@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  background-color: #f1f5f9; /* Fallback Slate-100 color */
+  font-family: sans-serif;
+}

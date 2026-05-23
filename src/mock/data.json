@@ -1,0 +1,52 @@
+{
+  "user": {
+    "name": "Software Engineer",
+    "email": "dev@riphah.edu.pk",
+    "role": "Administrator",
+    "avatar": "https://ui-avatars.com/api/?name=SE&background=6366f1&color=fff"
+  },
+  "servers": [
+    {
+      "id": "srv-001",
+      "name": "Primary Database",
+      "status": "online",
+      "region": "US-East",
+      "cpu": 42,
+      "ram": 65,
+      "uptime": "12d 4h"
+    },
+    {
+      "id": "srv-002",
+      "name": "Auth Service",
+      "status": "online",
+      "region": "EU-West",
+      "cpu": 12,
+      "ram": 30,
+      "uptime": "45d 2h"
+    },
+    {
+      "id": "srv-003",
+      "name": "Backup Cluster",
+      "status": "offline",
+      "region": "US-West",
+      "cpu": 0,
+      "ram": 0,
+      "uptime": "0d 0h"
+    },
+    {
+      "id": "srv-004",
+      "name": "Storage Node",
+      "status": "warning",
+      "region": "Asia-South",
+      "cpu": 88,
+      "ram": 92,
+      "uptime": "5d 14h"
+    }
+  ],
+  "logs": [
+    { "id": 1, "timestamp": "2026-05-23 10:00", "event": "User login success", "level": "info" },
+    { "id": 2, "timestamp": "2026-05-23 10:15", "event": "CPU threshold exceeded: srv-004", "level": "warning" },
+    { "id": 3, "timestamp": "2026-05-23 10:20", "event": "Database backup initiated", "level": "info" },
+    { "id": 4, "timestamp": "2026-05-23 10:45", "event": "Server srv-003 connection lost", "level": "error" }
+  ]
+}
